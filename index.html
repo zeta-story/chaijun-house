@@ -364,7 +364,7 @@ body::after{
   border-left:1px solid rgba(201,162,107,.6);
   background:linear-gradient(90deg,rgba(201,162,107,.07),transparent 85%);
 }
-.mono p{font-family:var(--serif);font-size:16px;line-height:1.95;color:#efe6d7;word-break:keep-all;text-wrap:balance}
+.mono p{font-family:var(--serif);font-size:16px;line-height:1.95;color:#efe6d7;word-break:keep-all;text-wrap:pretty}
 .mono p+p{margin-top:6px}
 .mono span{display:block;margin-top:14px;font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;color:var(--muted-2);text-transform:uppercase}
 .modal__foot{margin-top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -505,6 +505,11 @@ body::after{
   .house__foot{padding:28px 16px 40px;font-size:10.5px}
   .toast{left:16px;right:16px;transform:translateY(20px);justify-content:center;bottom:16px}
   .toast.is-on{transform:translateY(0)}
+}
+
+/* 인용구가 390px 화면에서 한 줄로 이어지도록 — 431px 이상에서는 16px 그대로 한 줄에 들어간다 */
+@media (max-width:430px){
+  .mono--oneline p{font-size:14px}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -835,7 +840,7 @@ body::after{
   <p class="modal__loc">1층 · 거실</p>
   <h2 class="modal__title">대리석 테이블 위 와인잔</h2>
   <p class="modal__desc">네가 좋아하던 달콤한 와인. 어린애처럼 단 걸 찾냐고 놀리면서도 잔뜩 사 두었다.</p>
-  <blockquote class="mono">
+  <blockquote class="mono mono--oneline">
     <p>“나는 여전히 단 건 싫어해.”</p>
     <p>“그래도 네가 생각나는 밤엔, 어쩔 수 없이 한 잔씩.”</p>
     <span>차이준</span>
